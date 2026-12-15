@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.3",
   "downloadUrl": "https://github.com/EuroFighterN/SmartCamAI/releases/latest/download/SmartCamAI_Setup.exe",
-  "notes": "• Официальный релиз SmartCam AI v1.0.0!\n• Виртуальная камера для Zoom\n• ИИ-боке и замена фона\n• Живой ИИ Gemini 4 Live с поиском в сети"
+  "notes": "• Саундборд + зацикливание + скорость и эффекты звука\n• Анти-Эхо для Zoom\n• Выключение камеры + фото на весь экран\n• Лазеры из глаз и 3 языка (RU/UK/EN)"
 }
